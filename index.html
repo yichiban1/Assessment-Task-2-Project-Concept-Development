@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="viewport" content="initial-scale=1,width=device-width,height=device-height,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Above the Black Gold</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.audio-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.audio-popup {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+.audio-popup h2 {
+  font-family: "nyt-cheltenham", Georgia, serif;
+  font-size: 28px;
+  font-weight: 200;
+  margin: 0 0 15px 0;
+  color: #333;
+}
+.audio-popup p {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  color: #666;
+  margin: 0 0 30px 0;
+  line-height: 1.5;
+}
+.audio-popup-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.audio-popup-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.audio-popup-btn--primary {
+  background: #333;
+  color: #fff;
+}
+.audio-popup-btn--primary:hover {
+  background: #555;
+}
+.audio-popup-btn--secondary {
+  background: #f0f0f0;
+  color: #333;
+}
+.audio-popup-btn--secondary:hover {
+  background: #e0e0e0;
+}
+.audio-popup.hidden {
+  display: none;
+}
+.audio-popup-overlay.hidden {
+  display: none;
+}
+</style>
+</head>
+<body>
+<div class="audio-popup-overlay" id="audioPopupOverlay">
+  <div class="audio-popup">
+    <h2>Enable Sound?</h2>
+    <p>Would you like to enable sound for the opening video? You can always toggle it later using the volume button.</p>
+    <div class="audio-popup-buttons">
+      <button class="audio-popup-btn audio-popup-btn--secondary" id="btnNoSound">No, Keep Silent</button>
+      <button class="audio-popup-btn audio-popup-btn--primary" id="btnSound">Yes, Enable Sound</button>
+    </div>
+  </div>
+</div>
+<div class="navigation">
+  <div class="navigation-left">
+    <a class="navigation-headline" href="#">Above the Black Gold</a>
+  </div>
+  <div class="navigation-right">
+    <a href="#" class="navigation-volume"><div class="navigation-icon"></div></a>
+    <div class="navigation-sections">
+      <a href="#1" class="navigation-section" title="Chapter One">1</a>
+    </div>
+  </div>
+</div>
+<div class="main">
+  <div class="article">
+    <div class="section video-sequence">
+      <a class="navigation-marker" id="1"></a>
+      <div class="video">
+        <div class="video-container">
+          <video id="openVideo" autoplay loop muted playsinline>
+            <source src="Open.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="video-caption video-caption--head">
+          <div class="video-headline headline">Above  <br>the <br>Black Gold</div>
+          <div class="video-summary">In the heart of Northeast China, 150 kilometers north of Harbin, lies the oil field that created a nation—my hometown, Daqing.</div>
+          <div class="scroll-prompt">
+            Scroll<br>
+            <svg width="18" height="8">
+              <path d="M0,0L9,7L18,0"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="video" data-animation>
+        <div class="video-container">
+          <video autoplay loop muted playsinline>
+            <source src="Location.mp4" type="video/mp4">
+          </video>
+          <div class="video-source">Satellite imagery: NASA</div>
+        </div>
+        <div class="video-caption video-caption--right">In most ways it resembles the hundreds of other oilfields across China, but this is the one that built a nation, the cradle of the country's petroleum industry.</div>
+      </div>
+      <div class="video">
+        <div class="video-container">
+          <img src="Snipaste_2026-04-05_21-56-18.png">
+        </div>
+        <div class="video-caption">But Daqing is different. Across the Songnen Plain's vast expanse stand the pump jacks that built a nation, tended by generations of workers whose grit forged China's industrial soul.</div>
+      </div>
+    </div>
+    <div class="section column" style="margin:50px auto;">
+      <div class="headline">Chapter One:<br>On the Wasteland </div>
+      <div class="byline-rule"></div>
+      <div class="byline byline--first">By <span class="author">Yi Fan</span><br>Photographs and video by <span class="author">internet</span>
+    </div>
+    <div class="section column" style="margin-top:50px;">
+      <p><span class="dropcap">D</span>aqing sits 150 kilometers north of Harbin, in the heart of the Songnen Plain. There was little to commend the spot, once a vast, uninhabited marsh — except that beneath its frozen soil lay one of the largest oilfields ever discovered. A rumor of black gold that would, in time, redefine a nation's industrial fate.
+
+      <p>And also that it became the place where, in the winter of 1960, tens of thousands of men descended upon the wilderness with little more than shovels, ropes, and a kind of desperate faith. They came from old battlefields, from abandoned farms, from railway cars that had stopped running. They slept in dugouts and drank snowmelt. They drilled not with technology but with will. Of all places, this remote corner of Northeast China — cold, featureless, wind-scraped — became the unlikely cradle of modern China's industrial ambition.
+
+      <p>To understand Daqing is to understand the rhythm of the pump jacks: the slow, steady rise and fall that has echoed across the plain for more than sixty years. That rhythm built a city. It fed a revolution. It financed the rise of a nation from poverty to something else entirely. But rhythms change. And so, too, has the ground beneath.
+      <p>In early autumn, we drove across straight highways that cut through soybean fields and rusting pipeline junctions, approaching Daqing from the south. Row after row of <i>nodding donkeys</i> came into view — pump jacks working even at the edge of housing blocks, between shopping malls and high school soccer fields. They no longer gush crude. Many have been slowed, replaced, or left to stand as monuments to a previous era. But they still move. They still nod, patiently, as if waiting for something to return.
+        <p>The city had grown quiet in a way that had nothing to do with noise. The young had left for the coast. The old stayed behind, walking their grandchildren past derricks that once powered a nation. The Chinese state still speaks of Daqing as a model — of industry, of sacrifice, of socialist man. But models age. And so do heroes.
+          <p>As we pulled over a few miles from the first well site, waiting to see what access remained to the old core area, there was only an eerie quiet. Not the silence of wilderness. The silence of something once full, now half-empty.
+            <p>We didn't know if the past would let us in. But we went anyway.
+    </div>
+  </div>
+</div>
+<script>
+(function() {
+  var overlay = document.getElementById('audioPopupOverlay');
+  var openVideo = document.getElementById('openVideo');
+  var btnSound = document.getElementById('btnSound');
+  var btnNoSound = document.getElementById('btnNoSound');
+  var isMuted = true;
+  btnSound.addEventListener('click', function() {
+    isMuted = false;
+    openVideo.muted = false;
+    overlay.classList.add('hidden');
+  });
+  btnNoSound.addEventListener('click', function() {
+    isMuted = true;
+    openVideo.muted = true;
+    overlay.classList.add('hidden');
+  });
+  window.toggleOpenVideoSound = function() {
+    isMuted = !isMuted;
+    openVideo.muted = isMuted;
+    return isMuted;
+  };
+  window.getOpenVideoMuted = function() {
+    return isMuted;
+  };
+})();
+</script>
+<script src="https://static01.nyt.com/newsgraphics/2013/10/27/south-china-sea/d4ddc253fb0e8783d3e57b3c5a189fcd2af63c5b/lib.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
